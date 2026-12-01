@@ -97,7 +97,7 @@
 <header>
   <p class="eyebrow">Dini Merasim</p>
   <h1>Gizlilik Politikası</h1>
-  <p class="meta">Yürürlük tarihi: 15 Kasım 2026 (güncellendi) · Uygulama sürümü 2.35.0</p>
+  <p class="meta">Yürürlük tarihi: 1 Aralık 2026 (güncellendi) · Uygulama sürümü 2.38.0</p>
 </header>
 
 <p class="lede">Dini Merasim; vefat eden sevdiklerinizi anmanıza, doğum günlerini dua ve şükürle kutlamanıza, hayırlı günleriniz için merasim düzenlemenize ve yakınlarınızla birlikte Kur’an okuyup dua etmenize yardımcı olur. Zikir halkaları, Akîka Takibi, İlahiler, namaz vakitleri ve hatırlatmalarla günlük ibadetlerinize eşlik eder. Bu sayfa, uygulamanın hangi verileri işlediğini, nerede sakladığını ve nasıl silebileceğinizi anlatır.</p>
@@ -114,6 +114,7 @@
     <li><strong>Hesap açmadan kullanım:</strong> Giriş ekranındaki "Giriş yapmadan keşfet" ile hesap gerektirmeyen bölümler (Kur'an, namaz vakitleri, ilahiler, dini filmler, Sağlık Köşesi gibi) hesapsız açılır. Bu kullanımda hesap açılmaz, adınız ve e-postanız toplanmaz; tercihleriniz yalnız cihazınızda saklanır. Paylaşım, tepki, kişi arama ve davet giriş ister.</li>
     <li><strong>Sağlık Köşesi:</strong> En yakın eczane ve sağlık kuruluşları uygulamanın içindeki listeden cihazda bulunur; konumunuz bunun için gönderilmez, liste güncellemeleri konumsuz indirilir. Favorileriniz ve son yerleriniz yalnız cihazınızda saklanır. Nöbetçi eczaneler için e-Devlet (Sağlık Bakanlığı, TİTCK) sayfası tarayıcınızda açılır; uygulama sağlık bilginizi toplamaz.</li>
     <li><strong>Derslik (Elif-Bâ, Kur'an Öğreniyorum):</strong> Elif-Bâ ilerlemeniz yalnız size açıktır. Çocuğunuz için yalnız adını ve yaş grubunu, açık rızanızla siz kaydedersiniz; kursa katılım da sizin onayınızla olur. Ödevler ve ilerleme yalnız size açıktır; kursa katılırsanız hoca çalışma süresi dışındakileri görür. Çocuklar uygulamada hesap açmaz. Derslik ses kaydetmez, mikrofon kullanmaz.</li>
+    <li><strong>Risalet (külliyatlar):</strong> Kademeli olarak açılır. Eserlerin metni uygulamanın içindedir; okuma yeriniz ve yazı boyunuz yalnız cihazınızda kalır. Keşfet'te alıntı paylaşırsanız sunucuya metin değil, yalnız eserin, bölümün ve satırların kimliği kaydedilir; onaylı takip bağlantılarınız 30 gün görür ve tepki verebilir.</li>
     <li><strong>Hesabınızı uygulama içinden tamamen silebilirsiniz.</strong></li>
     <li>Verilerinizi reklam amacıyla satmıyoruz.</li>
   </ul>
@@ -190,6 +191,16 @@
       <td>Kur'an kursu: kurs adı, cami, tarihler, ders günleri, hocanın adı soyadı; yoklama, duyurular, davet kodu ve yanlış kod denemeleri (bir saat)</td>
       <td>Kursu düzenlemek, velileri davet etmek, devamı izlemek</td>
       <td>Supabase; hoca ve kursa katılan çocukların velileri (veli sınıftaki diğer çocukları görmez). Kurs bitişinden bir yıl sonra silinir.</td>
+    </tr>
+    <tr>
+      <td>Risalet alıntı paylaşımı: eser, bölüm ve satır aralığının kimliği, ad tercihi, paylaşım zamanı; paylaşıma verilen tepkiler</td>
+      <td>Keşfet'te seçtiğiniz alıntıyı göstermek, tepki ve tepki bildirimi</td>
+      <td>Supabase; paylaşan ve onaylı takip bağlantıları, 30 gün. Alıntının metni sunucuya gitmez. Hesabınız silinince silinir.</td>
+    </tr>
+    <tr>
+      <td>Risalet'te okuma yeri (son açılan bölüm) ve yazı boyu</td>
+      <td>Okumayı kaldığınız yerden sürdürmek</td>
+      <td><span class="tag">Yalnızca cihazda</span></td>
     </tr>
     <tr>
       <td>Favori ilahiler ve "Sırayla çal" tercihi</td>
@@ -315,6 +326,10 @@
 <p><strong>Kur'an kursu:</strong> Bir hoca kurs açarsa kursun adı, camisi, tarihleri, ders günleri ve hocanın adı soyadı kaydedilir. Çocuğunuzu kursa katmak için ayrıca kurs aydınlatma metnine rıza verirsiniz. Hoca çocuğun adını, yaş grubunu, çalıştığı dersleri, yıldızlarını, ödev durumunu ve yoklamasını görür; çalışma süresini ve hesap bilgilerinizi göremez. Veliler sınıftaki diğer çocukları görmez. Hoca size duyuru ve devamsızlık bildirimi gönderebilir; çocuğunuzla yazışamaz. Davet kodunu yanlış deneme kayıtları kötüye kullanımı önlemek için bir saat tutulur. Çocuğunuzu kurstan çıkarınca ya da kurs bitişinden 30 gün sonra hocanın erişimi biter; kursun kayıtları bitişten bir yıl sonra silinir, çocuğunuzun ilerlemesi sizde kalır.</p>
 <p><strong>Ses:</strong> Derslik ses kaydetmez ve mikrofon kullanmaz.</p>
 
+<h3>Risalet (külliyatlar)</h3>
+<p><strong>Risalet bölümü uygulamada kademeli olarak açılır; açıldığında aşağıdaki kurallar geçerlidir.</strong> Mevlânâ, Yunus Emre, Süleyman Çelebi, Fuzûlî ve Mehmet Âkif Ersoy'un uygulamaya alınan eserlerinin metni uygulamanın içindedir (Vikikaynak, CC BY-SA 4.0); okumak için hesap ya da internet gerekmez. Okuma yeriniz ve yazı boyunuz yalnız cihazınızda saklanır. Bir alıntıyı Keşfet'te paylaşırsanız sunucuya alıntının metni değil, yalnız eserin, bölümün ve satırların kimliği kaydedilir; onaylı takip bağlantılarınız paylaşımı 30 gün görür ve tepki verebilir, tepki verilince size bildirim gider; adınızın görünmesi sizin seçiminizdir. Günde en çok 20 alıntı paylaşabilirsiniz.</p>
+<p><strong>Kaynağında oku:</strong> Telif kapsamındaki eserler (ör. Risâle-i Nûr) ve bağlantıyla verilen eserler Diyanet İşleri Başkanlığı, Kültür ve Turizm Bakanlığı, eRisale, Vikikaynak ve TDV İslâm Ansiklopedisi sayfalarında, uygulama içi tarayıcıda açılır; o sitelerin kendi gizlilik koşulları geçerlidir. Uygulama bu sitelere sizinle ilgili bilgi göndermez.</p>
+
 <h3>Merasimler, davetler ve canlı katılım</h3>
 <p>Merasimler yalnız davetlilere açıktır. Fiziksel merasimde yazdığınız il, ilçe ve açık adres yalnız merasimi düzenleyene ve davetlilere gösterilir; çevrim içi merasimde konum istenmez. Davetlinin yanıtı ve katılamadığında yerine önerdiği kişi düzenleyene gösterilir; önerilen kişi yalnız düzenleyen onaylarsa davet edilir. Canlı yayına katıldığınızda katılma zamanınız ve süreniz Supabase'de kaydedilir ve yalnız düzenleyen görür. Biten bir merasimi Keşfet'te paylaşırsanız seçtiğiniz kitle (herkes ya da yalnız davetliler) merasimin adını, türünü, tarihini ve il/ilçesini görür; açık adres ve davetli listesi paylaşılmaz, adınızın görünmesi sizin seçiminizdir. Kandil, bayram ya da mübarek gün merasimini adınızla paylaşırsanız paylaşımı görebilen onaylı takipçilerinize adınızla bildirim gider; adınızı gizlerseniz bildirim gönderilmez. Düzenleyen merasimi iptal ederse ya da tarihini, saatini veya yerini değiştirirse davetlilere bildirim gider. Düzenleyen bir davet bağlantısı paylaşabilir; bağlantıyla katılan kişi o merasimin davetlisi olur ve düzenleyen adını görür; yanlış kod denemeleri bir saat tutulur. Canlı merasimde o an bağlı olanların adları düzenleyene ve katılımcılara görünür.</p>
 
@@ -374,7 +389,7 @@
 
 <h2 id="hesap-silme">5. Saklama ve silme</h2>
 <p>Verileriniz hesabınız açık kaldığı sürece saklanır.</p>
-<p><strong>Hesabınızı silmek için:</strong> Uygulamada <em>Profil → Gizlilik Ayarları → Hesabımı Sil</em> adımlarını izleyin. Hesabınızla birlikte yakın, akîka ve adak kayıtlarınız, merasimleriniz, topluluk paylaşımlarınız ve Derslik kayıtlarınız (çocuk profilleri, ödevler, teslimler, ilerleme, açtığınız kurslar) sunucudan kaldırılır. Cihazdaki yerel kopyalar ve fotoğraflar, uygulamayı kaldırdığınızda silinir.</p>
+<p><strong>Hesabınızı silmek için:</strong> Uygulamada <em>Profil → Gizlilik Ayarları → Hesabımı Sil</em> adımlarını izleyin. Hesabınızla birlikte yakın, akîka ve adak kayıtlarınız, merasimleriniz, topluluk paylaşımlarınız (Risalet alıntıları ve tepkileri dahil) ve Derslik kayıtlarınız (çocuk profilleri, ödevler, teslimler, ilerleme, açtığınız kurslar) sunucudan kaldırılır. Cihazdaki yerel kopyalar ve fotoğraflar, uygulamayı kaldırdığınızda silinir.</p>
 <p>Uygulamayı kurmadan da <a href="./hesap-silme.html">hesap ve veri silme talebi</a> gönderebilirsiniz. Hesabınızın e-posta adresinden dinimerasimler@gmail.com adresine “Dini Merasim hesap silme” konusuyla yazın; şifre göndermeyin. Hesap sahipliği doğrulandıktan sonra talebinizi en geç 30 gün içinde sonuçlandırırız.</p>
 
 <h2>6. Haklarınız</h2>
